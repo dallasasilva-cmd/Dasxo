@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dasxo | Official Website</title>
+<meta name="description" content="Dasxo (Dallas Silva) is a Virginia-based trap, rap, ambient rap, and electronic rap artist. Producing everything independently since age 15.">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Dasxo | Official Website">
+<meta property="og:description" content="Trap / Rap / Ambient Rap / Electronic Rap artist from Virginia.">
+<meta property="og:type" content="website">
+
+<!-- JSON-LD Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MusicGroup",
+  "name": "Dasxo",
+  "alternateName": "Dallas Silva",
+  "genre": ["Trap", "Rap", "Ambient Rap", "Electronic Rap"],
+  "foundingLocation": {
+    "@type": "Place",
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "Virginia",
+      "addressCountry": "US"
+    }
+  },
+  "description": "Dasxo is a Virginia-based independent trap, rap, ambient rap, and electronic rap artist. Producing all music independently since age 15.",
+  "sameAs": [
+    "https://www.instagram.com/thisisgonnakillme/",
+    "https://open.spotify.com/artist/7xatL68cix6eDWlLr2tRQg",
+    "https://music.apple.com/us/artist/dasxo/1711887581"
+  ]
+}
+</script>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #0f0f0f;
+  color: #ffffff;
+  text-align: center;
+}
+
+header {
+  padding: 60px 20px;
+}
+
+h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+
+section {
+  max-width: 700px;
+  margin: 0 auto 60px auto;
+  padding: 0 20px;
+}
+
+a {
+  color: #1db954;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  padding: 40px 20px;
+  font-size: 0.9em;
+  color: #888;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Dasxo</h1>
+  <p>Trap • Rap • Ambient Rap • Electronic Rap</p>
+</header>
+
+<section>
+  <h2>About</h2>
+  <p>
+    Dasxo (Dallas Silva) is an independent artist from Virginia creating
+    trap, rap, ambient rap, and electronic rap. Producing everything
+    independently, he has been making music since age 15 and crafting
+    beats for over five years.
+  </p>
+</section>
+
+<section>
+  <h2>Listen</h2>
+  <p>
+    <a href="https://open.spotify.com/artist/7xatL68cix6eDWlLr2tRQg" target="_blank">
+      Listen on Spotify
+    </a>
+  </p>
+  <p>
+    <a href="https://music.apple.com/us/artist/dasxo/1711887581" target="_blank">
+      Listen on Apple Music
+    </a>
+  </p>
+</section>
+
+<section>
+  <h2>Connect</h2>
+  <p>
+    Instagram:
+    <a href="https://www.instagram.com/thisisgonnakillme/" target="_blank">
+      @thisisgonnakillme
+    </a>
+  </p>
+</section>
+
+<footer>
+  © 2026 Dasxo. All rights reserved.
+</footer>
+
+</body>
+</html>
